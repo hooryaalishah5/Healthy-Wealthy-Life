@@ -1,0 +1,6 @@
+{
+  "name": "Healthy Wealthy Life",
+  "description": "Guide people on how to live fit and healthy with simple daily exercises and balanced healthy diet plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
